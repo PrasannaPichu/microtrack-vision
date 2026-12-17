@@ -1,0 +1,11 @@
+.venv/
+frontend/node_modules/
+data/runs/
+data/uploads/
+data/raw/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

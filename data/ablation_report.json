@@ -1,0 +1,69 @@
+{
+  "saigon_60f_ablations": [
+    {
+      "ablation": "A_baseline_full_frame",
+      "mode": "baseline",
+      "frames": 60,
+      "achieved_fps": 34.39,
+      "det_p50_ms": 19.92,
+      "det_p95_ms": 22.36,
+      "trk_p50_ms": 0.64,
+      "public_tracks": 20
+    },
+    {
+      "ablation": "B_fixed_overlap_tile",
+      "mode": "fixed_tile",
+      "frames": 60,
+      "achieved_fps": 7.28,
+      "det_p50_ms": 123.78,
+      "det_p95_ms": 150.17,
+      "trk_p50_ms": 1.52,
+      "public_tracks": 43
+    },
+    {
+      "ablation": "C_adaptive_vision",
+      "mode": "adaptive",
+      "frames": 60,
+      "achieved_fps": 9.75,
+      "det_p50_ms": 91.84,
+      "det_p95_ms": 101.85,
+      "trk_p50_ms": 1.37,
+      "public_tracks": 38
+    },
+    {
+      "ablation": "D_adaptive_temporal_decision",
+      "mode": "adaptive",
+      "frames": 60,
+      "achieved_fps": 9.68,
+      "det_p50_ms": 92.15,
+      "det_p95_ms": 106.2,
+      "trk_p50_ms": 1.38,
+      "public_tracks": 37
+    },
+    {
+      "ablation": "E_full_scene_motion_rewind",
+      "mode": "adaptive",
+      "frames": 60,
+      "achieved_fps": 6.78,
+      "det_p50_ms": 92.8,
+      "det_p95_ms": 103.49,
+      "trk_p50_ms": 9.01,
+      "public_tracks": 34
+    }
+  ],
+  "synthetic_labeled_eval": {
+    "tp": 195,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.9466,
+    "idf1": 0.9726,
+    "hota_50": 0.9729,
+    "id_switches": 0,
+    "fragmentations": 1,
+    "stationary_fp": 0,
+    "tiny_gt_total": 206,
+    "tiny_gt_matched": 195,
+    "tiny_recall": 0.9466
+  }
+}

@@ -1,0 +1,57 @@
+# Python & Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Model weights & large binary artifacts
+weights/
+*.pt
+*.onnx
+*.engine
+*.mlpackage
+
+# Video footage & run outputs
+data/raw/
+data/normalized/
+data/runs/
+*.mp4
+*.webm
+*.avi
+*.mov
+*.mkv
+
+# Databases & local state
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local release packages and generated frontend metadata
+*.zip
+*.patch
+*.tsbuildinfo
+data/media/
+data/uploads/

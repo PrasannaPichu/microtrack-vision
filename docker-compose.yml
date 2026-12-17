@@ -1,0 +1,16 @@
+services:
+  microtrack-vision:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      - MICROTRACK_DEVICE=cpu
+      - MICROTRACK_DATA_DIR=/app/data
+      - MICROTRACK_WEIGHTS_DIR=/app/weights
+      - MICROTRACK_CORS_ORIGINS=http://127.0.0.1:8000,http://localhost:8000
+    volumes:
+      - ./data:/app/data
+      - ./weights:/app/weights
+    restart: unless-stopped

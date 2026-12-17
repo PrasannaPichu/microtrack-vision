@@ -1,0 +1,26 @@
+[
+  {
+    "rows": 10000,
+    "write_ms": 1.78,
+    "rows_per_sec_write": 5607346.0,
+    "disk_kb": 189.0,
+    "polars_p95_ms": 1.37,
+    "filtered_rows": 5553
+  },
+  {
+    "rows": 50000,
+    "write_ms": 6.43,
+    "rows_per_sec_write": 7774438.0,
+    "disk_kb": 934.51,
+    "polars_p95_ms": 0.97,
+    "filtered_rows": 27583
+  },
+  {
+    "rows": 200000,
+    "write_ms": 25.3,
+    "rows_per_sec_write": 7906154.0,
+    "disk_kb": 3823.18,
+    "polars_p95_ms": 1.98,
+    "filtered_rows": 109912
+  }
+]
